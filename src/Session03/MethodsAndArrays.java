@@ -93,7 +93,7 @@ public class MethodsAndArrays {
         String name = "Ali";
         int age = 30;
 //        greeting(name , age);
-        calc(10,0,'/');
+        int x  =calc(10,4,'/');
     }
     public static void greeting(String name2, int age){
         System.out.println("Hello " + name2);
@@ -101,23 +101,19 @@ public class MethodsAndArrays {
         System.out.println(" Ur Welcome");
         System.out.println("Can I help you?");
     }
-    protected static void calc(int num1, int num2, char symbol){
+    protected static int calc(int num1, int num2, char symbol){
         switch (symbol){
             case '+':
-                System.out.println(num1 + num2);
-            break;
+                return num1 + num2;
             case '-':
-                System.out.println(num1 - num2);
-            break;
+                return num1 - num2;
             case '*':
-                System.out.println(num1 * num2);
-            break;
+                return num1 * num2;
             case '/':
-                System.out.println(num1 / num2);
-            break;
+                return num1 / num2;
             default:
                 System.out.println("Invalid operator");
-            break;
+            return  0;
         }
 
     }
